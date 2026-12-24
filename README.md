@@ -4,6 +4,8 @@ A full-stack lost and found platform for college students. Post found items, rep
 
 ![React](https://img.shields.io/badge/React-19-blue) ![Vite](https://img.shields.io/badge/Vite-7-purple) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-teal) ![Express](https://img.shields.io/badge/Express-4-green) ![MongoDB](https://img.shields.io/badge/MongoDB-8-green)
 
+> **Status (December 2026):** the hosted version is offline. To try Khoj, run it on your own computer with the steps below.
+
 ---
 
 ## Features
@@ -43,8 +45,8 @@ A full-stack lost and found platform for college students. Post found items, rep
 ### 1. Clone
 
 ```bash
-git clone https://github.com/your-username/khoj.git
-cd khoj
+git clone https://github.com/Aarti-panchal01/khoj-2.0.git
+cd khoj-2.0
 ```
 
 ### 2. Frontend setup
