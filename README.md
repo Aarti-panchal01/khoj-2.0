@@ -6,7 +6,29 @@ A full-stack lost and found platform for college students. Post found items, rep
 
 > **Status (December 2026):** the hosted version is offline. To try Khoj, run it on your own computer with the steps below.
 
+![Khoj home page with sample posts](docs/images/home.png)
+
+![The feed of lost and found items, with sample data](docs/images/feed.png)
+
 ---
+
+## The story
+
+**Why I built it.** A lost charger drowned in campus WhatsApp groups. I wanted one place where a found item stays visible until its owner sees it. I launched the first version in January 2026, presented it at NITK Incub8 and rebuilt it here.
+
+**What I learned**
+
+- Sign-in, uploads, permissions and deployment, on something classmates could use
+- Working through pull requests on my own project, with security updates and tests
+- Getting people to post is harder than building the page they post on
+
+**With more time**
+
+- Start with one campus and one lost-and-found desk that posts every item
+- Send an alert when a new post matches something you lost
+- Let people try it without an account
+
+**Where it stands.** Finished, and offline. The code works: I ran all of it locally in December 2026 to take these screenshots. The website can't load posts because the khojapp.in domain has lapsed and the server behind it is gone. Bringing it back needs a host for `server/`, a MongoDB database, and `VITE_API_URL` pointing at that server.
 
 ## Features
 
