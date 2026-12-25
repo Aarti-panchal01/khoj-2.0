@@ -50,7 +50,7 @@ const About = () => (
           <p className="mt-1 text-sm text-ink-800">
             Khoj was founded by{' '}
             <a
-              href="https://aarti-tech-portfolio.vercel.app"
+              href="https://aarti-panchal.site/"
               target="_blank"
               rel="noreferrer noopener"
               className="font-semibold text-primary-900 underline underline-offset-2 hover:text-primary-700"
