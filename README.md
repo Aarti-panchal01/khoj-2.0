@@ -14,13 +14,13 @@ A full-stack lost and found platform for college students. Post found items, rep
 
 ## The story
 
-**Why I built it.** A lost charger drowned in campus WhatsApp groups. I wanted one place where a found item stays visible until its owner sees it. I launched the first version in January 2026, presented it at NITK Incub8 and rebuilt it here.
+**Why I built it.** A lost charger drowned in campus WhatsApp groups. I wanted one place where a found item stays visible until its owner sees it. I talked about it in an Instagram series and put up a few posters, and 500 people signed up within a week. I presented it at NITK Incub8 and rebuilt it here.
 
 **What I learned**
 
 - Sign-in, uploads, permissions and deployment, on something classmates could use
 - Working through pull requests on my own project, with security updates and tests
-- Getting people to post is harder than building the page they post on
+- Signing up is easy, changing a habit is hard. When people lost something, most still asked the cleaning staff first
 
 **With more time**
 
